@@ -1,0 +1,12 @@
+<odoo>
+    <record id="view_recruitment_position" model="ir.ui.view">
+        <field name="name">hr.job.form.recruitment.position</field>
+        <field name="model">hr.job</field>
+        <field name="inherit_id" ref="hr.view_hr_job_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='name']" position="before">
+                <field name="position_sequence" readonly="1"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>
